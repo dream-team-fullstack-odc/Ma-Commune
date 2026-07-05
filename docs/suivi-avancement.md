@@ -27,8 +27,8 @@ et les décisions importantes prises en cours de route.
 - Rédaction du cahier des charges initial (recueil des besoins).
 
 **En cours / à faire :**
-- Modélisation de la base de données (MCD/MLD avec Merise).
+- Modélisation de la base de données .
 - Mise en place du projet Spring Boot (backend) et Angular (frontend).
 
 **Décisions / remarques :**
-- Stack retenue : Spring Boot + Angular + MySQL, conformément à la formation ODC.
+- Stack retenue : Spring Boot + Angular , conformément à la formation ODC.

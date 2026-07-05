@@ -33,7 +33,7 @@ ma-commune/
 - [Nom Prénom 1]
 - [Nom Prénom 2]
 
-Encadrement technique : M. TAPSOBA
+
 
 ## 🚀 Démarrage du projet
 
